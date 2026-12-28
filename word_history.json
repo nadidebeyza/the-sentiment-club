@@ -1,11 +1,6 @@
 {
   "entries": [
     {
-      "word": "mujou",
-      "subtitle": "無常",
-      "published_at": "2026-10-03T19:54:33.958079+00:00"
-    },
-    {
       "word": "komorebi",
       "subtitle": "木漏れ日",
       "published_at": "2026-10-04T15:42:52.422619+00:00"
@@ -149,6 +144,11 @@
       "word": "oubaitori",
       "subtitle": "桜梅桃李",
       "published_at": "2026-12-28T11:42:32.503305+00:00"
+    },
+    {
+      "word": "datsuzoku",
+      "subtitle": "脱俗",
+      "published_at": "2026-12-28T11:42:33.967096+00:00"
     }
   ]
 }
