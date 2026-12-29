@@ -1,11 +1,6 @@
 {
   "entries": [
     {
-      "word": "ichigo-ichie",
-      "subtitle": "一期一会",
-      "published_at": "2026-10-04T20:00:03.522480+00:00"
-    },
-    {
       "word": "yugen",
       "subtitle": "幽玄",
       "published_at": "2026-10-05T23:07:54.267200+00:00"
@@ -149,6 +144,11 @@
       "word": "kotodama",
       "subtitle": "言霊",
       "published_at": "2026-12-28T21:25:39.659922+00:00"
+    },
+    {
+      "word": "komorebi",
+      "subtitle": "木漏れ日",
+      "published_at": "2026-12-29T18:37:05.835724+00:00"
     }
   ]
 }
