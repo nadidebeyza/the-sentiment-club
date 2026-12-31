@@ -1,11 +1,6 @@
 {
   "entries": [
     {
-      "word": "kintsugi",
-      "subtitle": "金継ぎ",
-      "published_at": "2026-10-07T17:52:03.877679+00:00"
-    },
-    {
       "word": "atarayo",
       "subtitle": "可惜夜",
       "published_at": "2026-10-07T21:54:39.992049+00:00"
@@ -149,6 +144,11 @@
       "word": "tamayura",
       "subtitle": "玉響",
       "published_at": "2026-12-31T18:30:30.087647+00:00"
+    },
+    {
+      "word": "shoshin",
+      "subtitle": "初心",
+      "published_at": "2026-12-31T22:34:37.714818+00:00"
     }
   ]
 }
